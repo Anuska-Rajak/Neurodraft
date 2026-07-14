@@ -1,0 +1,122 @@
+:root {
+  --bg: #ffffff;
+  --text: #1e293b;
+  --ghost: #94a3b8;
+  --border: #e2e8f0;
+  --focus: #2383e2;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/* Perfect Center Device Scaffolding */
+html, body, #root {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  width: 100%;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  
+  /* Bright, vibrant cosmic tech sky vignette gradient */
+  background: radial-gradient(circle at 50% 50%, #0050b8 0%, #06183a 65%, #010612 100%) !important;
+  position: relative;
+  overflow-x: hidden;
+}
+
+/* Layer A: High-Intensity Sparkle Star Matrix */
+body::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  opacity: 0.95;
+  pointer-events: none;
+  background-image: 
+    radial-gradient(circle, #ffffff 2.5px, transparent 3px),
+    radial-gradient(circle, #ffffff 1.8px, transparent 4px),
+    radial-gradient(circle, rgba(255,255,255,1) 3px, transparent 4px),
+    radial-gradient(circle, rgba(255,255,255,0.9) 1.2px, transparent 3.5px);
+  background-size: 180px 180px, 130px 130px, 260px 260px, 320px 320px;
+  background-position: 0 0, 35px 25px, 70px 110px, 140px 180px;
+  animation: highSparkle 2.5s ease-in-out infinite alternate;
+}
+
+/* Layer B: Deep Cosmic Background Drifting Constellations */
+body::after {
+  content: "";
+  position: absolute;
+  inset: -150px;
+  opacity: 0.55;
+  pointer-events: none;
+  background-image: 
+    radial-gradient(circle, #ffffff 1.5px, transparent 2px),
+    radial-gradient(circle, rgba(255,255,255,0.85) 2px, transparent 4px);
+  background-size: 280px 280px, 210px 210px;
+  background-position: 40px 50px, 100px 15px;
+  animation: constantDrift 80s linear infinite;
+}
+
+.editor-container-main {
+  width: 100%;
+  max-width: 880px;
+  padding: 40px 20px;
+  z-index: 10;
+  animation: blockFadeUp 0.5s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+/* Luminous Glassmorphic Dashboard Card Layout */
+.editor-card-frame {
+  position: relative;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  box-shadow: 0 35px 60px -15px rgba(0, 0, 0, 0.5), 0 0 90px rgba(35, 131, 226, 0.3);
+  min-height: 460px;
+  display: flex;
+  flex-direction: column;
+  overflow: visible;
+  width: 100%;
+}
+
+.font-serif { font-family: 'Merriweather', Georgia, serif; }
+.font-sans { font-family: 'Inter', system-ui, sans-serif; }
+
+/* Custom text cursor line utility */
+.custom-caret {
+  display: inline-block;
+  width: 2px;
+  height: 1.1em;
+  background: var(--focus);
+  vertical-align: -0.15em;
+  margin: 0 1px;
+  animation: cursorPulse 1s steps(1) infinite;
+}
+
+/* Tech Space Keyframe Matrices */
+@keyframes highSparkle {
+  0%, 100% { opacity: 0.45; transform: scale(0.98); }
+  50% { opacity: 1; transform: scale(1.02); }
+}
+
+@keyframes constantDrift {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes cursorPulse {
+  0%, 50% { opacity: 1; }
+  50.01%, 100% { opacity: 0; }
+}
+
+@keyframes blockFadeUp {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 768px) {
+  .editor-container-main { padding: 20px 12px; }
+}
