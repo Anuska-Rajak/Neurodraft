@@ -6,12 +6,6 @@ NeuroDraft is a sleek, responsive, AI-augmented collaborative text canvas featur
 
 ---
 
-## 📸 Interface Preview
-
-![NeuroDraft Writing Canvas App Screenshot](./screenshot.png)
-
----
-
 ## ✨ Primary Features
 
 * **Unified Input Engine:** A layered input field that prevents cursor lock issues while letting you type, backspace, and clear strings seamlessly across all platforms.
